@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.cache/
+!data/
+data/*
+!data/verified_wikiann_train_corrections.json
+models/
+results/
+*.joblib
+*.pt
+*.bin

@@ -1,0 +1,1 @@
+"""Vietnamese WikiANN NER project."""
